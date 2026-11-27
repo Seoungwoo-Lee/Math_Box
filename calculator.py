@@ -1,5 +1,4 @@
 
-# 안녕
-def print_hello():
-		print("hello")
-        
+# 기본 계산기
+def multiply(a, b):
+	return a * b
